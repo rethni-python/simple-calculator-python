@@ -14,4 +14,8 @@ Concepts Used:
 -Exception handling
 -Conditional statements
 
+Future Improvements:
+-Add loop functionality
+-Add GUI version
+
 
